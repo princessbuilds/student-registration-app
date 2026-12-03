@@ -1,0 +1,170 @@
+
+/* Main page */
+.app-container {
+  min-height: 100vh;
+  background-color: #FFF4EC;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.app-header h1 {
+  color: #1A1A1A;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  color: #777777;
+  font-size: 15px;
+}
+
+/* Registration card */
+.registration-card {
+  background-color: #FFFFFF;
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.registration-card h2 {
+  color: #1A1A1A;
+  margin-bottom: 25px;
+}
+
+/* Form fields */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  color: #333333;
+  font-weight: bold;
+}
+
+.form-group input {
+  padding: 13px;
+  border: 1px solid #EEEEEE;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #FF6A00;
+}
+
+/* Register button */
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #FF6A00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background-color: #E85F00;
+}
+
+
+/* Students section */
+.students-section {
+  max-width: 550px;
+  margin: 35px auto;
+}
+
+.students-section h2 {
+  color: #1A1A1A;
+  margin-bottom: 10px;
+}
+
+.student-count {
+  color: #777777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Empty message */
+.empty-message {
+  background-color: #FFFFFF;
+  padding: 25px;
+  text-align: center;
+  color: #999999;
+  border-radius: 12px;
+}
+
+/* Student list */
+.student-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual student card */
+.student-card {
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.student-card h3 {
+  color: #1A1A1A;
+  margin-bottom: 6px;
+}
+
+.student-card p {
+  color: #888888;
+  font-size: 14px;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #FFE5E5;
+  color: #D93030;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  background-color: #FFD1D1;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 25px 15px;
+  }
+
+  .app-header h1 {
+    font-size: 26px;
+  }
+
+  .registration-card {
+    padding: 22px;
+  }
+
+  .student-card {
+    gap: 12px;
+  }
+}
